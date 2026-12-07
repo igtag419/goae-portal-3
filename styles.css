@@ -6,3 +6,15 @@
 /* Ampliaciones de la revisión V2 */
 .brandname{font-size:clamp(20px,2.7vw,29px);letter-spacing:.075em}.hero h1,.pagehead h1{font-weight:700;letter-spacing:.015em}.sectionhead h2,.content h2{font-weight:700;letter-spacing:.015em}.card h3,.linkcard strong,.footer strong{font-weight:700}.unit-card{min-height:270px;display:flex;flex-direction:column;align-items:flex-start}.unit-card .pill{margin-top:auto}.pdf-frame{width:100%;height:min(88vh,1050px);min-height:620px;border:1px solid rgba(78,51,30,.25);background:#fff;box-shadow:var(--shadow);overflow:hidden}.pdf-frame iframe{display:block;width:100%;height:100%;border:0}.content h2{padding-bottom:8px;border-bottom:1px solid rgba(120,86,49,.22)}
 @media(max-width:760px){.pdf-frame{height:72vh;min-height:480px}.unit-card{min-height:0}}
+
+/* Tablas institucionales y material de formación — V6 */
+.table-wrap{width:100%;overflow-x:auto;margin:18px 0 28px;border:1px solid rgba(78,51,30,.25);background:rgba(255,250,238,.55)}
+.rank-table{width:100%;border-collapse:collapse;min-width:560px;font-family:'Cormorant Garamond',serif;font-size:17px;line-height:1.35}
+.rank-table th{background:#e2ead7;color:#302018;font-weight:700;text-align:center;padding:11px 13px;border:1px solid #6b5942}
+.rank-table td{padding:8px 13px;text-align:center;border:1px solid rgba(78,51,30,.55)}
+.rank-table tbody tr:nth-child(even){background:rgba(226,208,173,.34)}
+.rank-groups{margin-top:22px}
+.formation-diagram{display:grid;grid-template-columns:repeat(3,14px);gap:8px;justify-content:center;padding:16px;margin-top:12px}
+.formation-diagram i{display:block;width:14px;height:14px;border-radius:50%;background:#88857e}
+.formation-diagram i.marked{background:#b51e25}
+@media(max-width:760px){.rank-table{font-size:15px}.rank-table th,.rank-table td{padding:8px}}
